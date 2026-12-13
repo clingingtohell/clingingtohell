@@ -1,4 +1,4 @@
-<p align="center"> $\Huge{\textsf{I <> MY MOIRAIL}}$
+
 
 <p align="center"> 
   <img width="2048" height="1152" alt="image" src="https://github.com/user-attachments/assets/e07c3952-8eb6-4d10-9141-5b17207fdc41" /><br>
