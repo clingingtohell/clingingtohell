@@ -15,7 +15,7 @@ $\textit{Please don't say you love me.}$
 <p align="center">
   <strong>Crow</strong><br>
 $\scriptsize{\textsf{Alternatively: Brando, Jake, or any other name you'd like.}}$<br>
-<em>Any pronouns .</em> she/her <strong>PREFERRED</strong> !! <em>5teen</em><br>
+<em>Any pronouns .</em> she/her <strong>PREFERRED</strong> !! <em>6teen</em><br>
 $\color{rgb(31,148,0)}{\textsf{Jake English kin}}$
 
 <p align="center"> • ───────────────── •
